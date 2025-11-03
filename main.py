@@ -1,4 +1,4 @@
-import lexer
+from lexer import lexer
 import sys
 
 # Verificar si se pasó un argumento
@@ -18,7 +18,7 @@ while True:
         sys.stdout.write(f"El archivo '{filename}' no existe. Ingrese otro nombre de archivo: ")
         filename = input().strip()
 
-lexer.lexer.input(data)
+lexer.input(data)
 
 # Identifica tokens en la entrada
 print("Token - Lexema - Linea")
