@@ -34,7 +34,7 @@ tokens = [
     'EQ', 'NEQ', 'LT', 'LTE', 'GT', 'GTE',
 
     # Paréntesis, comas
-    'LPAREN', 'RPAREN', 'COMMA',
+    'LPAREN', 'RPAREN', 'COMMA', 'SEMICOLON'
 
     # Literales
     'NUMBER', 'STRING',
@@ -48,7 +48,7 @@ tokens = [
 
 
 
-# Definicion de Tokens (ER)
+# Definicion de Tokens (Regex)
 
 # Operadores aritméticos
 t_PLUS  = r'\+'
@@ -68,6 +68,7 @@ t_GTE = r'>='
 t_LPAREN = r'\('
 t_RPAREN = r'\)'
 t_COMMA  = r','
+t_SEMICOLON = r';'
 
 # ignorar espacios, tabs y saltos de lineas
 t_ignore = ' \t\r'
