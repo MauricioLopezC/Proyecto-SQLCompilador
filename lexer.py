@@ -75,7 +75,8 @@ t_ignore = ' \t\r'
 
 # TOkens con funciones
 
-# Identificadores y palabras reservadas
+# Identificadores y palabras reservadas,
+# si no es una palabra reservada, lo toma como ID
 def t_ID(t):
     r'[A-Za-z_][A-Za-z0-9_]*'
     t.type = reserved.get(t.value.lower(), 'ID')  # case-insensitive
